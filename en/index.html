@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Work Office · Artificial intelligence for professional firms and companies</title>
+<link rel="alternate" hreflang="it" href="/">
+<link rel="alternate" hreflang="en" href="/en/">
+<meta name="description" content="Custom AI assistants and agents for accountants, lawyers, notaries, medical practices, agencies and finance teams. Free 30-minute discovery call about your own case.">
+<style>
+:root{--inchiostro:#1b2433;--carta:#faf7f2;--ambra:#c8742a;--ambra-chiaro:#f4e4d2;--grigio:#5b6575;--linea:#e6dfd4;--bianco:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--carta);color:var(--inchiostro);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;font-weight:600;line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(2rem,5vw,3.2rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.6rem,3.4vw,2.2rem)}
+h3{font-size:1.2rem}
+p{margin:0 0 1em}
+a{color:inherit}
+.contenitore{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;background:rgba(250,247,242,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--linea);z-index:5}
+header .contenitore{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marchio{font-family:"Iowan Old Style",Georgia,serif;font-size:1.25rem;font-weight:600;text-decoration:none}
+.marchio span{color:var(--ambra)}
+nav a{margin-left:22px;text-decoration:none;color:var(--grigio);font-size:.95rem}
+nav a:hover{color:var(--inchiostro)}
+nav a.lingua{font-weight:700;color:var(--inchiostro);border:1px solid var(--linea);border-radius:8px;padding:5px 9px}
+.tasto{display:inline-block;background:var(--inchiostro);color:var(--bianco);text-decoration:none;padding:14px 24px;border-radius:10px;font-weight:600;border:0;font-size:1rem;cursor:pointer}
+.tasto:hover{background:#2c3a52}
+.tasto.chiaro{background:transparent;color:var(--inchiostro);border:1.5px solid var(--inchiostro)}
+.apertura{padding:84px 22px 64px}
+.apertura p.sotto{font-size:1.2rem;color:var(--grigio);max-width:640px}
+.apertura .azioni{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.nota{font-size:.9rem;color:var(--grigio);margin-top:14px}
+section{padding:64px 0;border-top:1px solid var(--linea)}
+.griglia{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.scheda{background:var(--bianco);border:1px solid var(--linea);border-radius:14px;padding:22px}
+.scheda ul{margin:.4em 0 0;padding-left:1.1em;color:var(--grigio)}
+.scheda li{margin:.25em 0}
+.etichetta{display:inline-block;font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ambra);font-weight:700;margin-bottom:8px}
+.passi{counter-reset:p;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.passo{counter-increment:p;padding-top:14px;border-top:3px solid var(--ambra)}
+.passo::before{content:counter(p);font-family:Georgia,serif;font-size:2rem;color:var(--ambra);display:block}
+.offerte .scheda{display:flex;flex-direction:column}
+.offerte .scheda.evidenza{border:2px solid var(--inchiostro)}
+.offerte .durata{color:var(--grigio);font-size:.95rem}
+.fascia{background:var(--inchiostro);color:var(--carta);border-radius:18px;padding:40px}
+.fascia p{color:#c9d0db}
+.fascia .tasto{background:var(--ambra)}
+details{background:var(--bianco);border:1px solid var(--linea);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:.8em 0 0;color:var(--grigio)}
+form{display:grid;gap:12px;max-width:560px}
+label{font-size:.9rem;font-weight:600}
+input,select,textarea{font:inherit;padding:12px 14px;border:1px solid #cfc6b8;border-radius:10px;background:var(--bianco);width:100%}
+textarea{min-height:110px}
+.consenso{font-size:.85rem;color:var(--grigio);display:flex;gap:10px;align-items:flex-start}
+.consenso input{width:auto;margin-top:4px}
+footer{padding:36px 0 60px;color:var(--grigio);font-size:.88rem;border-top:1px solid var(--linea)}
+@media (max-width:720px){.marchio{white-space:nowrap}nav{display:flex;align-items:center;gap:10px}nav a{margin-left:0!important}nav a:not(.tasto):not(.lingua){display:none}.apertura{padding:48px 22px 40px}.fascia{padding:28px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="contenitore">
+    <a class="marchio" href="#">AI<span>·</span>Work Office</a>
+    <nav>
+      <a href="#what">What we do</a>
+      <a href="#how">How we work</a>
+      <a href="#services">Services</a>
+      <a href="#faq">FAQ</a>
+      <a class="lingua" href="../" hreflang="it" lang="it" title="Versione italiana">IT</a>
+      <a class="tasto" href="#demo" style="padding:9px 16px;margin-left:22px">Free call</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="contenitore apertura">
+    <span class="etichetta">Artificial intelligence for firms and companies</span>
+    <h1>Less repetitive paperwork.<br>More time for the work that matters.</h1>
+    <p class="sotto">We build custom AI assistants and agents for your firm or your finance and admin office. They handle the repetitive work; you review and decide.</p>
+    <div class="azioni">
+      <a class="tasto" href="#demo">Book your free 30-minute call</a>
+      <a class="tasto chiaro" href="#what">See real examples</a>
+    </div>
+    <p class="nota">Online, no commitment, on your real case: not a generic presentation.</p>
+  </div>
+
+  <section id="what">
+    <div class="contenitore">
+      <h2>What AI can do in your work</h2>
+      <p style="color:var(--grigio);max-width:680px">We start from what you do every day, not from the technology. A few examples of what we build.</p>
+      <div class="griglia" style="margin-top:28px">
+        <div class="scheda">
+          <span class="etichetta">Accountants and payroll consultants</span>
+          <h3>Client documents in order</h3>
+          <ul>
+            <li>Collecting and checking missing documents, with automatic reminders to clients</li>
+            <li>Reading and sorting invoices, tax forms and notices</li>
+            <li>Draft replies to the most frequent questions</li>
+          </ul>
+        </div>
+        <div class="scheda">
+          <span class="etichetta">Lawyers and notaries</span>
+          <h3>Less time on drafting and deadlines</h3>
+          <ul>
+            <li>First drafts of deeds, letters and contracts from your own templates</li>
+            <li>Summaries of case files and long documents</li>
+            <li>Orderly collection of documents for files and closings</li>
+          </ul>
+        </div>
+        <div class="scheda">
+          <span class="etichetta">Medical and dental practices</span>
+          <h3>A front desk that never stops</h3>
+          <ul>
+            <li>Answers to bookings, reschedules and recurring questions</li>
+            <li>Appointment and recall reminders</li>
+            <li>Fewer phone calls for your staff, no clinical data leaving the practice</li>
+          </ul>
+        </div>
+        <div class="scheda">
+          <span class="etichetta">Real estate and insurance agencies</span>
+          <h3>Every enquiry followed up</h3>
+          <ul>
+            <li>Instant replies to leads from portals and your website</li>
+            <li>Preparing listings, property sheets and quotes</li>
+            <li>Managing client renewals and deadlines</li>
+          </ul>
+        </div>
+        <div class="scheda">
+          <span class="etichetta">Companies</span>
+          <h3>Automated back office</h3>
+          <ul>
+            <li>Supplier invoices: reading, checking, booking</li>
+            <li>Payment reminders and reconciliations</li>
+            <li>Custom CRM: clients, quotes and activities in one place</li>
+          </ul>
+        </div>
+        <div class="scheda">
+          <span class="etichetta">For everyone</span>
+          <h3>Your know-how, always at hand</h3>
+          <ul>
+            <li>An internal assistant that answers using your own documents and procedures</li>
+            <li>Hands-on AI training for your staff</li>
+            <li>Clear rules on what AI may and may not do</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="contenitore">
+      <h2>How we work</h2>
+      <div class="passi" style="margin-top:24px">
+        <div class="passo"><h3>Discovery call</h3><p>30 minutes online, free. Tell us about your work and what eats your time, and we tell you what AI would do in your case.</p></div>
+        <div class="passo"><h3>Analysis</h3><p>One day with you to map your processes and choose where to start. You get a written plan with fixed costs and timelines.</p></div>
+        <div class="passo"><h3>Build</h3><p>We build the solution on your own tools and test it with you on real cases before it goes live.</p></div>
+        <div class="passo"><h3>Support</h3><p>We look after the system over time: updates, small improvements and help whenever you need it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="offerte">
+    <div class="contenitore">
+      <h2>Services</h2>
+      <p style="color:var(--grigio);max-width:680px">Fixed prices, agreed before we start. No hidden costs.</p>
+      <div class="griglia" style="margin-top:24px">
+        <div class="scheda">
+          <span class="etichetta">Start here</span>
+          <h3>Free discovery call</h3>
+          <p class="durata">30 minutes online</p>
+          <p>One of your cases, a concrete test. No commitment.</p>
+        </div>
+        <div class="scheda">
+          <span class="etichetta">Analysis</span>
+          <h3>Analysis day</h3>
+          <p class="durata">1 day, online or on site</p>
+          <p>Process mapping, priorities and a written plan with a fixed quote.</p>
+        </div>
+        <div class="scheda evidenza">
+          <span class="etichetta">Tailor-made</span>
+          <h3>Build</h3>
+          <p class="durata">2 to 6 weeks</p>
+          <p>Assistants, agents, automations or CRMs built for you and delivered working.</p>
+        </div>
+        <div class="scheda">
+          <span class="etichetta">Ongoing</span>
+          <h3>Monthly support</h3>
+          <p class="durata">Monthly fee, cancel anytime</p>
+          <p>Maintenance, updates, support and continuous small improvements.</p>
+        </div>
+        <div class="scheda">
+          <span class="etichetta">Training</span>
+          <h3>Team workshop</h3>
+          <p class="durata">Half a day online</p>
+          <p>How to use AI every day in a useful and safe way, with exercises on your own work.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="contenitore">
+      <h2>Your data stays yours</h2>
+      <div class="griglia" style="margin-top:20px">
+        <div class="scheda"><h3>No training on your data</h3><p style="color:var(--grigio)">We use professional AI services that do not use your data to train their models.</p></div>
+        <div class="scheda"><h3>Human in control</h3><p style="color:var(--grigio)">AI prepares, you approve. Nothing reaches your clients without a rule you decided.</p></div>
+        <div class="scheda"><h3>Only what is needed</h3><p style="color:var(--grigio)">Each system sees only the data its task requires, and every operation is logged.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="contenitore">
+      <h2>Frequently asked questions</h2>
+      <details><summary>Do we have to change the software we use?</summary><p>No. We start from your tools (management software, email, shared folders) and connect to them wherever possible.</p></details>
+      <details><summary>Do we need someone technical in-house?</summary><p>No. We deliver something you use like any other program, and we train your team.</p></details>
+      <details><summary>How much does it cost?</summary><p>It depends on what you really need. After the call and the analysis you get a fixed quote: you know the cost upfront.</p></details>
+      <details><summary>Do you only work online?</summary><p>We work with firms and companies across Italy and Europe, almost always online. On site when needed.</p></details>
+      <details><summary>What if we end up not using it?</summary><p>That is why we start from a small, concrete case: if it does not save you time in your daily work, we will be the first to tell you.</p></details>
+    </div>
+  </section>
+
+  <section id="demo">
+    <div class="contenitore">
+      <div class="fascia">
+        <h2>Book your free call</h2>
+        <p>Tell us in two lines what you do and what takes up most of your time. We reply within one business day to schedule the 30 minutes.</p>
+        <p style="margin-top:22px"><a class="tasto" href="https://prenota.aiworkoffice.com/?c=sito-en">Pick a day and time</a></p>
+        <p style="color:#c9d0db;font-size:15px">Our calendar opens: choose a free afternoon slot (Italian time) and the confirmation with the video call link arrives by email right away. Prefer to write? <a href="mailto:info@aiworkoffice.com" style="color:var(--carta)">info@aiworkoffice.com</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="contenitore">
+    <p><strong>AI Work Office</strong> · <a href="mailto:info@aiworkoffice.com" style="color:inherit">info@aiworkoffice.com</a></p>
+    <p><a href="privacy.html">Privacy notice</a> · <a href="mailto:info@aiworkoffice.com">info@aiworkoffice.com</a> · <a href="../" lang="it">Italiano</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

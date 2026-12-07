@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Work Office · Intelligenza artificiale per studi professionali e aziende</title>
+<link rel="alternate" hreflang="it" href="/">
+<link rel="alternate" hreflang="en" href="/en/">
+<meta name="description" content="Assistenti e agenti IA costruiti su misura per commercialisti, avvocati, notai, studi medici, agenzie e uffici amministrativi. Call conoscitiva gratuita di 30 minuti sul vostro caso.">
+<style>
+:root{--inchiostro:#1b2433;--carta:#faf7f2;--ambra:#c8742a;--ambra-chiaro:#f4e4d2;--grigio:#5b6575;--linea:#e6dfd4;--bianco:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--carta);color:var(--inchiostro);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;font-weight:600;line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(2rem,5vw,3.2rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.6rem,3.4vw,2.2rem)}
+h3{font-size:1.2rem}
+p{margin:0 0 1em}
+a{color:inherit}
+.contenitore{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;background:rgba(250,247,242,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--linea);z-index:5}
+header .contenitore{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marchio{font-family:"Iowan Old Style",Georgia,serif;font-size:1.25rem;font-weight:600;text-decoration:none}
+.marchio span{color:var(--ambra)}
+nav a{margin-left:22px;text-decoration:none;color:var(--grigio);font-size:.95rem}
+nav a:hover{color:var(--inchiostro)}
+nav a.lingua{font-weight:700;color:var(--inchiostro);border:1px solid var(--linea);border-radius:8px;padding:5px 9px}
+.tasto{display:inline-block;background:var(--inchiostro);color:var(--bianco);text-decoration:none;padding:14px 24px;border-radius:10px;font-weight:600;border:0;font-size:1rem;cursor:pointer}
+.tasto:hover{background:#2c3a52}
+.tasto.chiaro{background:transparent;color:var(--inchiostro);border:1.5px solid var(--inchiostro)}
+.apertura{padding:84px 22px 64px}
+.apertura p.sotto{font-size:1.2rem;color:var(--grigio);max-width:640px}
+.apertura .azioni{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.nota{font-size:.9rem;color:var(--grigio);margin-top:14px}
+section{padding:64px 0;border-top:1px solid var(--linea)}
+.griglia{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.scheda{background:var(--bianco);border:1px solid var(--linea);border-radius:14px;padding:22px}
+.scheda ul{margin:.4em 0 0;padding-left:1.1em;color:var(--grigio)}
+.scheda li{margin:.25em 0}
+.etichetta{display:inline-block;font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ambra);font-weight:700;margin-bottom:8px}
+.passi{counter-reset:p;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.passo{counter-increment:p;padding-top:14px;border-top:3px solid var(--ambra)}
+.passo::before{content:counter(p);font-family:Georgia,serif;font-size:2rem;color:var(--ambra);display:block}
+.offerte .scheda{display:flex;flex-direction:column}
+.offerte .scheda.evidenza{border:2px solid var(--inchiostro)}
+.offerte .durata{color:var(--grigio);font-size:.95rem}
+.fascia{background:var(--inchiostro);color:var(--carta);border-radius:18px;padding:40px}
+.fascia p{color:#c9d0db}
+.fascia .tasto{background:var(--ambra)}
+details{background:var(--bianco);border:1px solid var(--linea);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:.8em 0 0;color:var(--grigio)}
+form{display:grid;gap:12px;max-width:560px}
+label{font-size:.9rem;font-weight:600}
+input,select,textarea{font:inherit;padding:12px 14px;border:1px solid #cfc6b8;border-radius:10px;background:var(--bianco);width:100%}
+textarea{min-height:110px}
+.consenso{font-size:.85rem;color:var(--grigio);display:flex;gap:10px;align-items:flex-start}
+.consenso input{width:auto;margin-top:4px}
+footer{padding:36px 0 60px;color:var(--grigio);font-size:.88rem;border-top:1px solid var(--linea)}
+@media (max-width:720px){.marchio{white-space:nowrap}nav{display:flex;align-items:center;gap:10px}nav a{margin-left:0!important}nav a:not(.tasto):not(.lingua){display:none}.apertura{padding:48px 22px 40px}.fascia{padding:28px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="contenitore">
+    <a class="marchio" href="#">AI<span>·</span>Work Office</a>
+    <nav>
+      <a href="#cosa">Cosa facciamo</a>
+      <a href="#come">Come lavoriamo</a>
+      <a href="#offerte">Servizi</a>
+      <a href="#domande">Domande</a>
+      <a class="lingua" href="en/" hreflang="en" lang="en" title="English version">EN</a>
+      <a class="tasto" href="#demo" style="padding:9px 16px;margin-left:22px">Call gratuita</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="contenitore apertura">
+    <span class="etichetta">Intelligenza artificiale per studi e aziende</span>
+    <h1>Meno pratiche ripetitive.<br>Più tempo per il lavoro che conta.</h1>
+    <p class="sotto">Costruiamo assistenti e agenti di intelligenza artificiale su misura per il vostro studio o il vostro ufficio amministrativo. Si occupano del lavoro ripetitivo, voi controllate e decidete.</p>
+    <div class="azioni">
+      <a class="tasto" href="#demo">Prenota la call gratuita di 30 minuti</a>
+      <a class="tasto chiaro" href="#cosa">Vedi esempi concreti</a>
+    </div>
+    <p class="nota">Online, senza impegno, sul vostro caso reale: non una presentazione generica.</p>
+  </div>
+
+  <section id="cosa">
+    <div class="contenitore">
+      <h2>Cosa può fare l'IA nel vostro lavoro</h2>
+      <p style="color:var(--grigio);max-width:680px">Partiamo da quello che fate ogni giorno, non dalla tecnologia. Alcuni esempi di quello che costruiamo.</p>
+      <div class="griglia" style="margin-top:28px">
+        <div class="scheda">
+          <span class="etichetta">Commercialisti e consulenti del lavoro</span>
+          <h3>Documenti dei clienti in ordine</h3>
+          <ul>
+            <li>Raccolta e controllo dei documenti mancanti, con promemoria automatici ai clienti</li>
+            <li>Lettura e smistamento di fatture, F24 e comunicazioni</li>
+            <li>Bozze di risposta alle domande più frequenti</li>
+          </ul>
+        </div>
+        <div class="scheda">
+          <span class="etichetta">Avvocati e notai</span>
+          <h3>Meno tempo su atti e scadenze</h3>
+          <ul>
+            <li>Prime bozze di atti, lettere e contratti dai vostri modelli</li>
+            <li>Sintesi di fascicoli e documenti lunghi</li>
+            <li>Raccolta ordinata dei documenti per pratiche e rogiti</li>
+          </ul>
+        </div>
+        <div class="scheda">
+          <span class="etichetta">Studi medici e dentistici</span>
+          <h3>Una segreteria che non si ferma</h3>
+          <ul>
+            <li>Risposte a prenotazioni, spostamenti e domande ricorrenti</li>
+            <li>Promemoria degli appuntamenti e dei richiami</li>
+            <li>Meno telefonate per la segreteria, nessun dato clinico all'esterno</li>
+          </ul>
+        </div>
+        <div class="scheda">
+          <span class="etichetta">Agenzie immobiliari e assicurative</span>
+          <h3>Ogni richiesta seguita</h3>
+          <ul>
+            <li>Risposta immediata ai contatti dai portali e dal sito</li>
+            <li>Preparazione di schede, annunci e preventivi</li>
+            <li>Gestione dei rinnovi e delle scadenze dei clienti</li>
+          </ul>
+        </div>
+        <div class="scheda">
+          <span class="etichetta">Aziende</span>
+          <h3>Amministrazione automatizzata</h3>
+          <ul>
+            <li>Ciclo fatture passive: lettura, controllo, registrazione</li>
+            <li>Solleciti di pagamento e riconciliazioni</li>
+            <li>CRM su misura: clienti, offerte e attività in un unico posto</li>
+          </ul>
+        </div>
+        <div class="scheda">
+          <span class="etichetta">Per tutti</span>
+          <h3>La vostra conoscenza, sempre a portata</h3>
+          <ul>
+            <li>Un assistente interno che risponde usando i vostri documenti e procedure</li>
+            <li>Formazione pratica del personale sull'uso dell'IA</li>
+            <li>Regole chiare su cosa l'IA può fare e cosa no</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="come">
+    <div class="contenitore">
+      <h2>Come lavoriamo</h2>
+      <div class="passi" style="margin-top:24px">
+        <div class="passo"><h3>Call conoscitiva</h3><p>30 minuti online, gratis. Ci raccontate il vostro lavoro e cosa vi porta via tempo, noi vi diciamo cosa farebbe l'IA nel vostro caso.</p></div>
+        <div class="passo"><h3>Analisi</h3><p>Una giornata con voi per capire i processi e scegliere da dove partire. Ne esce un piano scritto con costi e tempi fissi.</p></div>
+        <div class="passo"><h3>Costruzione</h3><p>Realizziamo la soluzione sui vostri strumenti e la proviamo con voi su casi reali, prima di metterla in uso.</p></div>
+        <div class="passo"><h3>Assistenza</h3><p>Seguiamo il sistema nel tempo: aggiornamenti, piccoli miglioramenti e supporto quando serve.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="offerte" class="offerte">
+    <div class="contenitore">
+      <h2>Servizi</h2>
+      <p style="color:var(--grigio);max-width:680px">Prezzi fissi, concordati prima di iniziare. Nessun costo nascosto.</p>
+      <div class="griglia" style="margin-top:24px">
+        <div class="scheda">
+          <span class="etichetta">Si parte da qui</span>
+          <h3>Call conoscitiva gratuita</h3>
+          <p class="durata">30 minuti online</p>
+          <p>Un caso vostro, una prova concreta. Senza impegno.</p>
+        </div>
+        <div class="scheda">
+          <span class="etichetta">Analisi</span>
+          <h3>Giornata di analisi</h3>
+          <p class="durata">1 giornata, online o in sede</p>
+          <p>Mappatura dei processi, priorità e piano scritto con preventivo fisso.</p>
+        </div>
+        <div class="scheda evidenza">
+          <span class="etichetta">Su misura</span>
+          <h3>Realizzazione</h3>
+          <p class="durata">Da 2 a 6 settimane</p>
+          <p>Assistenti, agenti, automazioni o CRM costruiti per voi e consegnati funzionanti.</p>
+        </div>
+        <div class="scheda">
+          <span class="etichetta">Nel tempo</span>
+          <h3>Assistenza mensile</h3>
+          <p class="durata">Canone mensile, disdetta quando volete</p>
+          <p>Manutenzione, aggiornamenti, supporto e piccoli miglioramenti continui.</p>
+        </div>
+        <div class="scheda">
+          <span class="etichetta">Formazione</span>
+          <h3>Workshop per il team</h3>
+          <p class="durata">Mezza giornata online</p>
+          <p>Come usare l'IA ogni giorno in modo utile e sicuro, con esercizi sul vostro lavoro.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="contenitore">
+      <h2>I vostri dati restano vostri</h2>
+      <div class="griglia" style="margin-top:20px">
+        <div class="scheda"><h3>Nessun addestramento</h3><p style="color:var(--grigio)">Usiamo servizi professionali di IA che non usano i vostri dati per addestrare i modelli.</p></div>
+        <div class="scheda"><h3>Controllo umano</h3><p style="color:var(--grigio)">L'IA prepara, voi approvate. Nulla parte verso i vostri clienti senza una regola decisa da voi.</p></div>
+        <div class="scheda"><h3>Solo quello che serve</h3><p style="color:var(--grigio)">Ogni sistema vede solo i dati necessari al suo compito, e ogni operazione resta registrata.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="domande">
+    <div class="contenitore">
+      <h2>Domande frequenti</h2>
+      <details><summary>Dobbiamo cambiare i programmi che usiamo?</summary><p>No. Partiamo dai vostri strumenti (gestionale, posta, cartelle condivise) e ci colleghiamo a quelli, dove possibile.</p></details>
+      <details><summary>Serve qualcuno di tecnico nello studio?</summary><p>No. Vi consegniamo qualcosa che si usa come un normale programma, e vi formiamo noi.</p></details>
+      <details><summary>Quanto costa?</summary><p>Dipende da cosa serve davvero. Dopo la call e l'analisi ricevete un preventivo fisso: sapete prima quanto spendete.</p></details>
+      <details><summary>Lavorate solo online?</summary><p>Lavoriamo con studi e aziende in tutta Italia, quasi sempre online. Quando serve, anche in sede.</p></details>
+      <details><summary>E se poi non lo usiamo?</summary><p>Per questo si parte da un caso piccolo e concreto: se non vi fa risparmiare tempo nel lavoro di tutti i giorni, ve lo diciamo noi per primi.</p></details>
+    </div>
+  </section>
+
+  <section id="demo">
+    <div class="contenitore">
+      <div class="fascia">
+        <h2>Prenota la call gratuita</h2>
+        <p>Raccontateci in due righe che lavoro fate e cosa vi porta via più tempo. Vi rispondiamo entro un giorno lavorativo per fissare i 30 minuti.</p>
+        <p style="margin-top:22px"><a class="tasto" href="https://prenota.aiworkoffice.com/?c=sito">Scegli giorno e ora della call</a></p>
+        <p style="color:#c9d0db;font-size:15px">Si apre il nostro calendario: scegliete un pomeriggio libero, la conferma con il collegamento alla videochiamata arriva subito per email. Preferite scriverci? <a href="mailto:info@aiworkoffice.com" style="color:var(--carta)">info@aiworkoffice.com</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="contenitore">
+    <p><strong>AI Work Office</strong> · <a href="mailto:info@aiworkoffice.com" style="color:inherit">info@aiworkoffice.com</a></p>
+    <p><a href="privacy.html">Informativa privacy</a> · <a href="mailto:info@aiworkoffice.com">info@aiworkoffice.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
